@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+views
+public
+README.md
+db
+.env.example
